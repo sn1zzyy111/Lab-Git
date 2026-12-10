@@ -18,7 +18,7 @@ int main() {
     cin >> n;
 
     if (a > b || h <= 0 || n <= 0) {
-        cout << "Incorrect data!" << endl;
+        cout << "Invalid input data!" << endl;
         return 1;
     }
 
